@@ -832,3 +832,83 @@ button {
     transform: none;
   }
 }
+
+
+/* EDUCATION */
+
+.education-section {
+  position: relative;
+}
+
+.education-list {
+  margin-top: 55px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.education-card {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 35px;
+  padding: 35px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: padding-left 0.3s ease;
+}
+
+.education-card:hover {
+  padding-left: 12px;
+}
+
+.education-period {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #929EAD;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.education-period span:last-child {
+  color: #70E0B0;
+}
+
+.education-details {
+  display: flex;
+  gap: 25px;
+}
+
+.education-number {
+  color: #70E0B0;
+  font-size: 13px;
+  padding-top: 5px;
+}
+
+.education-details h3 {
+  font-size: 23px;
+  margin: 0 0 9px;
+}
+
+.education-details h4 {
+  color: #929EAD;
+  font-size: 14px;
+  font-weight: 400;
+  margin: 0 0 14px;
+}
+
+.education-details p {
+  color: #929EAD;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 600px;
+}
+
+@media (max-width: 650px) {
+  .education-card {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .education-details h3 {
+    font-size: 20px;
+  }
+}
+

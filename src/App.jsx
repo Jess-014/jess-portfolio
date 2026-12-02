@@ -58,7 +58,7 @@ const expertise = [
     title: "Full-Stack Development",
     description:
       "Building responsive interfaces and functional web applications, from frontend experiences to backend logic.",
-    skills: ["HTML & CSS", "JavaScript", "React", "Node.js", "Express", "SQL"],
+    skills: ["HTML & CSS", "JavaScript", "React", "Node.js", "Express", "SQL", "PostgreSQL", "REST APIs", "Version Control (Git)", "Responsive Design", "Problem Solving", "Debugging & Testing", "Deployment & Hosting"],
   },
   {
     icon: Network,
@@ -66,7 +66,7 @@ const expertise = [
     title: "Computer Networking",
     description:
       "Exploring how systems communicate, connect and exchange information across networks.",
-    skills: ["TCP/IP", "OSI Model", "IP Addressing", "Protocols", "Networking Fundamentals"],
+    skills: ["Network Infrastructure", "Network Configuration", "Connectivity Testing", "Network Protocols & Services", "Networking Fundamentals"],
   },
   {
     icon: ShieldCheck,
@@ -74,7 +74,7 @@ const expertise = [
     title: "Cybersecurity",
     description:
       "Developing practical security knowledge through digital forensics, security fundamentals and ethical hacking.",
-    skills: ["Linux", "Nmap", "Digital Forensics", "Vulnerability Assessment", "Security Fundamentals"],
+    skills: ["Linux", "Digital Forensics", "Vulnerability Assessment", "Security Fundamentals", "Security Best Practices", "Open Source Intelligence", "Security Tools", "Risk Assessment", "Security Awareness & Training", "Malware Analysis"],
   },
 ];
 
@@ -128,6 +128,7 @@ function Navbar() {
 
   const links = [
     ["About", "#about"],
+    ["Education", "#education"],
     ["Expertise", "#expertise"],
     ["Projects", "#projects"],
     ["Contact", "#contact"],
@@ -302,6 +303,72 @@ function About() {
     </section>
   );
 }
+
+
+function Education() {
+  const education = [
+    {
+      period: "2026 — PRESENT",
+      institution: "University of Cross River State (UNICROSS)",
+      qualification: "Computer Science (B.Sc.)",
+      description:
+        "Currently pursuing a one-year top-up programme, with a pathway to a B.Sc. in Computer Science.",
+      type: "UNIVERSITY",
+    },
+    {
+      period: "2-YEAR PROGRAMME",
+      institution: "NIIT",
+      qualification: "National Diploma (ND)",
+      description:
+        "Completed a two-year software engineering programme, developing foundational knowledge in software development and information technology.",
+      type: "PROFESSIONAL TRAINING",
+    },
+    {
+      period: "6-MONTH PROGRAMME",
+      institution: "NIIT — Cybersecurity Training",
+      qualification: "Cybersecurity Training",
+      description:
+        "Completed practical cybersecurity training covering security fundamentals, digital forensics and hands-on security exercises.",
+      type: "SPECIALISED TRAINING",
+    },
+  ];
+
+  return (
+    <section className="section education-section" id="education">
+      <div className="section-heading reveal">
+        <span className="section-label">02 / ACADEMIC JOURNEY</span>
+        <h2>
+          Learning today.
+          <br />
+          <span className="muted-heading">Building tomorrow.</span>
+        </h2>
+      </div>
+
+      <div className="education-list">
+        {education.map((item, index) => (
+          <article className="education-card reveal" key={item.institution}>
+            <div className="education-period">
+              <span>{item.period}</span>
+              <span>{item.type}</span>
+            </div>
+
+            <div className="education-details">
+              <span className="education-number">
+                0{index + 1}
+              </span>
+              <div>
+                <h3>{item.qualification}</h3>
+                <h4>{item.institution}</h4>
+                <p>{item.description}</p>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 
 function Expertise() {
   return (
@@ -508,6 +575,7 @@ export default function App() {
       <main>
         <Hero />
         <About />
+        <Education />
         <Expertise />
         <Projects />
         <BeyondCode />
